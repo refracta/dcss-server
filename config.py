@@ -88,7 +88,7 @@ def create_game(game_key, overrides=None):
     return game_key, config
 
 
-version_range = range(11, 34 + 1)
+version_range = range(11, 35 + 1)
 versions = list(version_range)
 mods = [
     {"name": None, "suffix": "", "options": [], "inprogress": None},

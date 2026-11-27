@@ -94,6 +94,10 @@ install-game() {
     mkdir -p $SAVEDIR/{,sprint,zotdef,descent}
     mkdir -p $DATADIR
 
+    # Publish tournament data even before the first game records an event.
+    : >> "$SAVEDIR/logfile"
+    : >> "$SAVEDIR/milestones"
+
     create-dgl-directories
     fix-chroot-directory-permissions
     copy-game-binary
