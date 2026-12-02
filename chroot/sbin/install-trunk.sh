@@ -205,8 +205,8 @@ if [[ -n "${SGV_MAJOR}" && -n "${SGV_MINOR}" ]]; then
 
     echo "Installing game"
     install-game
-    register-game-version
     patch-webserver
+    register-game-version
 else
     echo "Could not figure out version tags. Installation cancelled."
     echo "Aborting installation!"
