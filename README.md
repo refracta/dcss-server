@@ -130,3 +130,7 @@ $SCRIPTS/web/init.sh
 
 With the help of many developers in the `#crawl-dev` IRC channel, the implementation goals of this project were successfully achieved.
 Special thanks to [gammafunk](https://github.com/gammafunk) for their assistance with server settings, and [Sentei](https://github.com/Rytisgit), the developer of [DCSSReplay](https://github.com/Rytisgit/dcssreplay) and maintainer of [dgamelaunch-dcss-forks-server](https://github.com/Rytisgit/dgamelaunch-dcss-forks-server), for monitoring the server setup process and providing invaluable advice and issue resolution.
+
+### Site-specific WebTiles patches
+
+With CNC configuration enabled, place unified diffs in `server/etc/webserver-patches/*.patch` in the mounted configuration checkout. Use file paths relative to the installed WebTiles root (patch level 0). The installer applies them in filename order after copying the site files, skips an already applied patch, and reports a conflict as a setup failure. The directory is optional.
