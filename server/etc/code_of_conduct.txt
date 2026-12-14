@@ -23,6 +23,7 @@ suspended at any time, with no warning.
     * Performing repetitive actions to reach extremely high turncounts, outside
       of normal gameplay (e.g. waiting for millions of turns)
     * Running chat bots without prior consent from an administrator
+    * Automating gameplay without prior approval from an administrator
     * Engaging in any attack which degrades the performance of the server
 
    These actions can negatively impact server performance and affect the
